@@ -1,2 +1,2 @@
-# Sistematizaci-nM-todosEstad-sticos
+# SistematizacionMetodosEstadisticos
 Repositorio en GitHub con la documentación del proceso de análisis de datos en un documento reproducible.
